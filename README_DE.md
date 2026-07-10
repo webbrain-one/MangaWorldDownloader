@@ -1,6 +1,6 @@
 # MangaWorld Downloader 
-Ein Downloader für mangaworld.ac,
-dies ist ein Projekt für Bildungszwecke, das nicht mit mangaworld.ac verbunden ist. Ich bin nicht für die Nutzung und die Bilder auf mangaworld.ac verantwortlich.
+Ein Downloader für mangaworld.mx,
+dies ist ein Projekt für Bildungszwecke, das nicht mit mangaworld.mx verbunden ist. Ich bin nicht für die Nutzung und die Bilder auf mangaworld.mx verantwortlich.
 
 [IT Übersetzung](README_IT.md)
 [EN Übersetzung](README.md)
@@ -13,7 +13,7 @@ dies ist ein Projekt für Bildungszwecke, das nicht mit mangaworld.ac verbunden 
 # Im Falle eines CloudFlare-Captchas
 Um die Sperre zu umgehen, benötigt das Programm das cf_clearance-Cookie und den User-Agent des Browsers, den Sie zum Lösen des Captchas verwendet haben.
 
-- Token: Lösen Sie das Captcha auf www.mangaworld.ac und ermitteln Sie in der Dev Console den Wert des cf_clearance-Cookies
+- Token: Lösen Sie das Captcha auf www.mangaworld.mx und ermitteln Sie in der Dev Console den Wert des cf_clearance-Cookies
   ![Token](https://i.imgur.com/HYUu0M0.png)
 
 - BenutzerAgent: Unter www.whatsmyua.info können Sie Ihren UserAgent sehen
