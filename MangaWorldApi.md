@@ -1,6 +1,6 @@
 # Pagina Archivio
 Json Sono caricati in pagina tra '.concat(' & ') \<script>'
-https://www.mangaworld.ac/archive?page=1
+https://www.mangaworld.mx/archive?page=1
 
 Questa è la struttura importante
  ``` 
@@ -65,9 +65,9 @@ Questa è la struttura importante
 
 # Pagina Manga
 si trova sempre nello stesso punto nel file html del precedente
-https://www.mangaworld.ac/manga/2070/onii-chan-is-done-for
+https://www.mangaworld.mx/manga/2070/onii-chan-is-done-for
 la pagina dei manga può essere vista anche così
-https://www.mangaworld.ac/manga/`numero id` quindi può essere ottenuto ciclando da 170 a 2332 (ultimo attuale). così da saltare le query all archivio
+https://www.mangaworld.mx/manga/`numero id` quindi può essere ottenuto ciclando da 170 a 2332 (ultimo attuale). così da saltare le query all archivio
 
 ```
 "o":
